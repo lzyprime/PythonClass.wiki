@@ -19,6 +19,7 @@ a.1 Python程序设计(第2版)  董付国  清华大学出版社 （教材）
 a.2 Python基础教程（第2版）Magnus Lie Hetland人民邮电出版社
 
 b. 在线资源：
+
 [https://www.python.org/doc/](https://www.python.org/doc/)
 
 [http://www.runoob.com/python/python-tutorial.html](http://www.runoob.com/python/python-tutorial.html)
