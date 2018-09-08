@@ -26,5 +26,10 @@ b. 在线资源：
 
 [http://www.iplaypy.com](http://www.iplaypy.com)
 
+### 4、开发环境：
+- Pycharm
+- IDLE
+- Anaconda
+
 
 
