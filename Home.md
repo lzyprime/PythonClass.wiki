@@ -20,6 +20,10 @@ a.2 Python基础教程（第2版）Magnus Lie Hetland人民邮电出版社
 
 b. 在线资源：
 [https://www.python.org/doc/](https://www.python.org/doc/)
+
 [http://www.runoob.com/python/python-tutorial.html](http://www.runoob.com/python/python-tutorial.html)
+
 [http://www.iplaypy.com](http://www.iplaypy.com)
+
+
 
